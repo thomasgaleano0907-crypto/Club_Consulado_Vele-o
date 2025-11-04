@@ -80,12 +80,12 @@ header{
 }
 
 .cita p{
-	color:#ffffff;
+	color:#e9e9e9;
 	text-transform: capitalize;
 	font-family:'Times New Roman', Times, serif;
 }
 .cita h3,h1{
-	color: #EAEAEA;
+	color: #e9e9e9;
 }
 .btn-rojo {font-weight: bold;
   padding: 0.5rem 1em;
@@ -396,3 +396,4 @@ text-align: center;
 .ns{
 	width: 1250px;
 }
+
